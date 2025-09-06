@@ -1,0 +1,298 @@
+1
+00:00:00,000 --> 00:00:08,000
+Umbedesho Medley - Lusanda Beja
+<i><font color="yellow">(Xhosa Hymn)</font></i>
+
+2
+00:00:08,000 --> 00:00:18,000
+Masibulele kuJesu
+<i><font color="yellow">(Let us give thanks to Jesus)</font></i>
+
+3
+00:00:18,000 --> 00:00:29,000
+Ngokuba wasifela
+<i><font color="yellow">(Because He died for us)</font></i>
+
+4
+00:00:29,000 --> 00:00:44,000
+Wasenzela izibele
+<i><font color="yellow">(He showed us kindness)</font></i>
+
+5
+00:00:44,000 --> 00:00:56,000
+Ngokusifela kwakhe
+<i><font color="yellow">(By dying for us)</font></i>
+
+6
+00:00:58,000 --> 00:01:12,000
+Thina bantwana bemfama
+<i><font color="yellow">(We, the children of the blind)</font></i>
+
+7
+00:01:12,000 --> 00:01:25,000
+Oweza kuthi apha
+<i><font color="yellow">(Who came to us here)</font></i>
+
+8
+00:01:25,000 --> 00:01:40,000
+Akwakhetha bala lamntu
+<i><font color="yellow">(He did not choose based on race)</font></i>
+
+9
+00:01:40,000 --> 00:01:51,000
+Wafel'abazimfama
+<i><font color="yellow">(He died for the blind)</font></i>
+
+10
+00:01:51,000 --> 00:02:08,000
+Tarhu bawo, tarhu bawo
+<i><font color="yellow">(Have mercy, Father, have mercy, Father)</font></i>
+
+11
+00:02:08,000 --> 00:02:20,000
+Yiba nofefe kuthi
+<i><font color="yellow">(Be gracious to us)</font></i>
+
+12
+00:02:20,000 --> 00:02:35,000
+Tarhu bawo, tarhu bawo
+<i><font color="yellow">(Have mercy, Father, have mercy, Father)</font></i>
+
+13
+00:02:35,000 --> 00:02:47,000
+Yiba nofefe kuthi
+<i><font color="yellow">(Be gracious to us)</font></i>
+
+14
+00:02:47,000 --> 00:03:01,000
+Nkosi, bhek’ ibandla lakho,
+<i><font color="yellow">(Lord, look upon Your congregation,)</font></i>
+
+15
+00:03:01,000 --> 00:03:12,000
+Uyabona selomile;
+<i><font color="yellow">(You see it is dry;)</font></i>
+
+16
+00:03:12,000 --> 00:03:27,000
+Limathise ngom’sa wakho;
+<i><font color="yellow">(Water it with Your grace;)</font></i>
+
+17
+00:03:27,000 --> 00:03:40,000
+Konk’ okwethu kuphelile.
+<i><font color="yellow">(All that is ours has come to an end.)</font></i>
+
+18
+00:03:40,000 --> 00:03:54,000
+Usizwisi lawamandla
+<i><font color="yellow">(You understand our weaknesses)</font></i>
+
+19
+00:03:54,000 --> 00:04:05,000
+Abafundi bathenjiswa,
+<i><font color="yellow">(The disciples were promised,)</font></i>
+
+20
+00:04:05,000 --> 00:04:20,000
+Silifuze lelobandla
+<i><font color="yellow">(We resemble that congregation)</font></i>
+
+21
+00:04:20,000 --> 00:04:30,000
+Elaqala, labusiswa.
+<i><font color="yellow">(That began and was blessed.)</font></i>
+
+22
+00:04:30,000 --> 00:04:45,000
+Thel’ uMoya oyiNgcwele
+<i><font color="yellow">(Pour out the Holy Spirit)</font></i>
+
+23
+00:04:45,000 --> 00:04:56,000
+Phezu kwabantwana bakho.
+<i><font color="yellow">(Upon Your children.)</font></i>
+
+24
+00:04:56,000 --> 00:05:10,000
+Vus’ owakho umsebenzi,
+<i><font color="yellow">(Revive Your work,)</font></i>
+
+25
+00:05:10,000 --> 00:05:21,000
+Libathszw’ igama lakho.
+<i><font color="yellow">(Let Your name be glorified.)</font></i>
+
+26
+00:05:23,000 --> 00:05:35,000
+Thel’ uMoya oyiNgcwele
+<i><font color="yellow">(Pour out the Holy Spirit)</font></i>
+
+27
+00:05:35,000 --> 00:05:46,000
+Phezu kwabantwana bakho.
+<i><font color="yellow">(Upon Your children.)</font></i>
+
+28
+00:05:46,000 --> 00:06:00,000
+Vus’ owakho umsebenzi,
+<i><font color="yellow">(Revive Your work,)</font></i>
+
+29
+00:06:00,000 --> 00:06:15,000
+Libathszw’ igama lakho.
+<i><font color="yellow">(Let Your name be glorified.)</font></i>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*******************
+
+30
+00:06:35,000 --> 00:06:41,000
+Ngenani emasangweni akhe ngokubulela,
+<i><font color="yellow">(Enter His gates with thanksgiving,)</font></i>
+
+31
+00:06:41,000 --> 00:06:52,000
+Nasemakhusini akhe ngendumiso:
+<i><font color="yellow">(And His courts with praise:)</font></i>
+
+32
+00:06:52,000 --> 00:06:58,000
+Yibani nokubulela kuye,
+<i><font color="yellow">(Be thankful to Him,)</font></i>
+
+33
+00:06:58,000 --> 00:07:10,000
+Nidumise igama lakhe.
+<i><font color="yellow">(Bless His name.)</font></i>
+
+34
+00:07:10,000 --> 00:07:16,000
+Yazini ukuba uYehova unguThixo:
+<i><font color="yellow">(Know that the Lord is God:)</font></i>
+
+35
+00:07:16,000 --> 00:07:27,000
+Nguye osidalileyo asisithi ,
+<i><font color="yellow">(It is He who made us, and not we ourselves,)</font></i>
+
+36
+00:07:27,000 --> 00:07:32,000
+Yithina bantu bakhe,
+<i><font color="yellow">(We are His people,)</font></i>
+
+37
+00:07:32,000 --> 00:07:42,000
+Neegusha zedlelo lakhe.
+<i><font color="yellow">(And the sheep of His pasture.)</font></i>
+
+38
+00:07:42,000 --> 00:07:54,000
+Nakukuvuka komzimba ekufeni;
+<i><font color="yellow">(Even in the resurrection of the body from death;)</font></i>
+
+39
+00:07:55,000 --> 00:08:05,000
+Nabubomi obungunaphakade
+<i><font color="yellow">(And life everlasting)</font></i>
+
+40
+00:08:05,000 --> 00:08:10,000
+Amen
+<i><font color="yellow">(Amen)</font></i>
+
+41
+00:08:10,000 --> 00:08:23,000
+Nakukuvuka komzimba ekufeni;
+<i><font color="yellow">(Even in the resurrection of the body from death;)</font></i>
+
+42
+00:08:23,000 --> 00:08:34,000
+Nabubomi obungunaphakade
+<i><font color="yellow">(And life everlasting)</font></i>
+
+43
+00:08:34,000 --> 00:08:40,000
+Amen
+<i><font color="yellow">(Amen)</font></i>
+
+44
+00:08:43,000 --> 00:08:53,000
+Uyingcwele, Uyingcwele, Uyingcwele
+<i><font color="yellow">(You are holy, You are holy, You are holy)</font></i>
+
+45
+00:08:53,000 --> 00:09:06,000
+Yehova Thixo wemikhosi
+<i><font color="yellow">(Lord God of hosts)</font></i>
+
+46
+00:09:06,000 --> 00:09:17,000
+IZulu lizele kwanomhlaba
+<i><font color="yellow">(Heaven and earth are full)</font></i>
+
+47
+00:09:17,000 --> 00:09:30,000
+Bubukhulu bobugwalisa bakho
+<i><font color="yellow">(Of the greatness of Your glory)</font></i>
+
+48
+00:09:30,000 --> 00:09:42,000
+Uyingcwele, Uyingcwele, Uyingcwele
+<i><font color="yellow">(You are holy, You are holy, You are holy)</font></i>
+
+49
+00:09:42,000 --> 00:09:54,000
+Yehova Thixo wemikhosi
+<i><font color="yellow">(Lord God of hosts)</font></i>
+
+50
+00:09:54,000 --> 00:10:05,000
+IZulu lizele kwanomhlaba
+<i><font color="yellow">(Heaven and earth are full)</font></i>
+
+51
+00:09:54,000 --> 00:10:16,000
+Bubukhulu bobugwalisa bakho
+<i><font color="yellow">(Of the greatness of Your glory)</font></i>
+
+52
+00:10:17,000 --> 00:10:29,000
+Uyingcwele, Uyingcwele, Uyingcwele
+<i><font color="yellow">(You are holy, You are holy, You are holy)</font></i>
+
+53
+00:10:29,000 --> 00:10:41,000
+Yehova Thixo wemikhosi
+<i><font color="yellow">(Lord God of hosts)</font></i>
+
+54
+00:10:41,000 --> 00:10:51,000
+IZulu lizele kwanomhlaba
+<i><font color="yellow">(Heaven and earth are full)</font></i>
+
+55
+00:10:51,000 --> 00:11:04,000
+Bubukhulu bobugwalisa bakho
+<i><font color="yellow">(Of the greatness of Your glory)</font></i>
+
+56
+00:11:04,000 --> 00:13:50,000
+Bubukhulu bobugwalisa bakho
+<i><font color="yellow">(Of the greatness of Your glory)</font></i>
+
